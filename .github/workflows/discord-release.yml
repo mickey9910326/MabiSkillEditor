@@ -99,7 +99,7 @@ jobs:
                 color: 9024762,
                 thumbnail: { url: $thumb },
                 fields: $flds,
-                footer: { text: "irusan-fanclub/MabiSkillEditor" }
+                footer: { text: "mickey9910326/MabiSkillEditor" }
               }],
               allowed_mentions: { parse: [] }
             }')
